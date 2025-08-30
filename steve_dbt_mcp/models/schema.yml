@@ -1,0 +1,36 @@
+version: 2
+
+models:
+  - name: customer
+    description: "Customer information table containing basic customer details"
+    columns:
+      - name: customer_id
+        description: "Unique identifier for each customer"
+        tests:
+          - unique
+          - not_null
+      - name: first_name
+        description: "Customer's first name"
+        tests:
+          - not_null
+      - name: last_name
+        description: "Customer's last name"
+        tests:
+          - not_null
+      - name: gender
+        description: "Customer's gender (M/F)"
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["M", "F"]
+      - name: phone_number
+        description: "Customer's phone number"
+        tests:
+          - not_null
+      - name: email
+        description: "Customer's email address"
+        tests:
+          - not_null
+          - unique
+          - valid_email

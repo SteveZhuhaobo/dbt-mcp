@@ -1,0 +1,50 @@
+[0m22:55:36.357716 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10dfcc2f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f067750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f0679d0>]}
+
+
+============================== 22:55:36.404848 | 521f7067-8213-4785-9f4f-5026195e449d ==============================
+[0m22:55:36.404848 [info ] [MainThread]: Running with dbt=1.10.9
+[0m22:55:36.405686 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'empty': 'None', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'introspect': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'indirect_selection': 'eager', 'no_print': 'None', 'cache_selected_only': 'False', 'invocation_command': 'dbt init steve-dbt-mcp', 'log_format': 'default', 'target_path': 'None', 'write_json': 'True', 'log_cache_events': 'False', 'fail_fast': 'False', 'log_path': 'logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'printer_width': '80', 'profiles_dir': '/Users/zhuhaobo/.dbt', 'debug': 'False', 'use_colors': 'True'}
+[0m22:55:36.476453 [info ] [MainThread]: Creating dbt configuration folder at /Users/zhuhaobo/.dbt
+[0m22:55:56.430461 [debug] [MainThread]: Starter project path: /Users/zhuhaobo/Documents/dbt-mcp-learning/dbt-mcp/.venv/lib/python3.13/site-packages/dbt/include/starter_project
+[0m22:55:56.442221 [info ] [MainThread]: 
+Your new dbt project "steve_dbt_mcp" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m22:55:56.443007 [info ] [MainThread]: Setting up your profile.
+[0m22:56:17.656692 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m22:56:17.657311 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m22:56:17.657750 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m23:03:03.344242 [info ] [MainThread]: Profile steve_dbt_mcp written to /Users/zhuhaobo/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m23:03:03.359671 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 447.11368, "process_in_blocks": "0", "process_kernel_time": 1.450555, "process_mem_max_rss": "289165312", "process_out_blocks": "0", "process_user_time": 7.616514}
+[0m23:03:03.364068 [debug] [MainThread]: Command `dbt init` succeeded at 23:03:03.363757 after 447.12 seconds
+[0m23:03:03.365460 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f0de520>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x12611d5b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x126fef240>]}
+[0m23:03:03.366826 [debug] [MainThread]: Flushing usage events
+[0m23:03:04.246774 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:10:01.192342 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cf7be50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e492640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e492460>]}
+
+
+============================== 23:10:01.199510 | 90bbec5a-963f-43a3-93a6-62f4b29246a7 ==============================
+[0m23:10:01.199510 [info ] [MainThread]: Running with dbt=1.10.9
+[0m23:10:01.200612 [debug] [MainThread]: running dbt with arguments {'debug': 'False', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'fail_fast': 'False', 'cache_selected_only': 'False', 'quiet': 'False', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'empty': 'False', 'printer_width': '80', 'profiles_dir': '/Users/zhuhaobo/.dbt', 'send_anonymous_usage_stats': 'True', 'use_experimental_parser': 'False', 'static_parser': 'True', 'partial_parse': 'True', 'use_colors': 'True', 'invocation_command': 'dbt build', 'log_format': 'default', 'log_path': 'logs', 'introspect': 'True', 'target_path': 'None', 'no_print': 'None', 'warn_error': 'None'}
+[0m23:10:01.201677 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /Users/zhuhaobo/Documents/dbt-mcp-learning/dbt-mcp/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m23:10:01.203524 [debug] [MainThread]: Resource report: {"command_name": "build", "command_success": false, "command_wall_clock_time": 0.11276567, "process_in_blocks": "0", "process_kernel_time": 0.153242, "process_mem_max_rss": "91021312", "process_out_blocks": "0", "process_user_time": 1.708628}
+[0m23:10:01.204345 [debug] [MainThread]: Command `dbt build` failed at 23:10:01.204080 after 0.11 seconds
+[0m23:10:01.204988 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cf7be50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e4920a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e492220>]}
+[0m23:10:01.205596 [debug] [MainThread]: Flushing usage events
+[0m23:10:02.030147 [debug] [MainThread]: An error was encountered while trying to flush usage events
